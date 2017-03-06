@@ -10,5 +10,8 @@ This option let's the player activate or deactivate the sound of the game and al
 The game is closed when this option is selected.
 NOTE: NOT FINAL ART
 
-![](https://1drv.ms/w/s!Ap_nuwZ4aOnggRE9AW3u4LMjSs5f)
+#Game Map
+
+#In Game UI
+![](https://drive.google.com/file/d/0B0sH9MdBriWLUDRHTmVWOWJPTWc/view?usp=sharing)
 
