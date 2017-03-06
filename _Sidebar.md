@@ -1,7 +1,7 @@
 # Table of Contents
 * [Home](https://github.com/TinoTano/AoE_Project2/wiki)
 * [GDD](https://github.com/TinoTano/AoE_Project2/wiki)
-* [UI Document](https://github.com/TinoTano/AoE_Project2/UI-Document)
+* [UI Document]https://github.com/TinoTano/AoE_Project2/wiki/UI-Document)
 * [Audio Bible](https://github.com/TinoTano/AoE_Project2/wiki)
 * [Art Bible](https://github.com/TinoTano/AoE_Project2/wiki)
 * [Tech Document](https://github.com/TinoTano/AoE_Project2/wiki/Tech-Document)
