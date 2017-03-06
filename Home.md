@@ -1,4 +1,4 @@
-# **Welcome to the (game name) wiki!**
+# **Welcome to the Age Of The Rings wiki!**
 
 -- short description with a screenshot --
 
