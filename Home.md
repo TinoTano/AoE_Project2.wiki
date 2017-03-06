@@ -25,7 +25,7 @@
 
 [**Audio Bible**](https://github.com/TinoTano/AoE_Project2/wiki/Home)
 
-[**Art Bible**](https://github.com/TinoTano/AoE_Project2/wiki/Home)
+[**Art Bible**](https://github.com/TinoTano/AoE_Project2/wiki/Art-Bible)
 
 [**Tech Document**](https://github.com/TinoTano/AoE_Project2/wiki/Tech-Document)
 
