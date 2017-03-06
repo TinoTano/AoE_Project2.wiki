@@ -19,16 +19,16 @@
 
 # **Index**
 
-[**GDD**](https://github.com/marcdp1997)
+[**GDD**](https://github.com/TinoTano/AoE_Project2/wiki/Home)
 
-[**UI Document**](https://github.com/TinoTano)
+[**UI Document**](https://github.com/TinoTano/AoE_Project2/wiki/Home)
 
-[**Audio Bible**](https://github.com/rodrigodpl)
+[**Audio Bible**](https://github.com/TinoTano/AoE_Project2/wiki/Home)
 
-[**Art Bible**](https://github.com/Paui8)
+[**Art Bible**](https://github.com/TinoTano/AoE_Project2/wiki/Home)
 
-[**Tech Document**](https://github.com/JosepUPC)
+[**Tech Document**](https://github.com/TinoTano/AoE_Project2/wiki/Tech-Document)
 
-[**QA Plan**](https://github.com/dafral)
+[**QA Plan**](https://github.com/TinoTano/AoE_Project2/wiki/Home)
 
-[**Production Plan**](https://github.com/dafral)
+[**Production Plan**](https://github.com/TinoTano/AoE_Project2/wiki/Home)
