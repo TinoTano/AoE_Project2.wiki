@@ -21,7 +21,7 @@
 
 [**GDD**](https://github.com/TinoTano/AoE_Project2/wiki/Home)
 
-[**UI Document**](https://github.com/TinoTano/AoE_Project2/wiki/Home)
+[**UI Document**](https://github.com/TinoTano/AoE_Project2/wiki/UI-Document)
 
 [**Audio Bible**](https://github.com/TinoTano/AoE_Project2/wiki/Home)
 
