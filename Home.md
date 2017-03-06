@@ -1,8 +1,8 @@
-# Welcome to the (game name) wiki!
+# **Welcome to the (game name) wiki!**
 
--- Brief description of game here --
+-- short description with a screenshot --
 
-# Team members
+# **Team members**
 
 **Team Lead & Management:** [Marc de Pedro](https://github.com/marcdp1997)
 
@@ -15,3 +15,20 @@
 **UI:** [Josep Huguet](https://github.com/JosepUPC)
 
 **QA:** [David Franco](https://github.com/dafral)
+
+
+# **Index**
+
+[**GDD**](https://github.com/marcdp1997)
+
+[**UI Document**](https://github.com/TinoTano)
+
+[**Audio Bible**](https://github.com/rodrigodpl)
+
+[**Art Bible**](https://github.com/Paui8)
+
+[**Tech Document**](https://github.com/JosepUPC)
+
+[**QA Plan**](https://github.com/dafral)
+
+[**Production Plan**](https://github.com/dafral)
