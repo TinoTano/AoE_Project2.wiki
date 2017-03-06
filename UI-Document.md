@@ -1,4 +1,4 @@
-# Main Menu
+![](https://drive.google.com/file/d/0B0sH9MdBriWLUDRHTmVWOWJPTWc/view?usp=sharing)# Main Menu
 The cursor will use the same sprites as the original Age of Empires. The background is changed to suit the new Lord Of The Rings environment, and also the buttons are redesigned. The options are:
 ## a. Campaign
 Campaign or story mode lets the player load a previous campaign or start a brand new one, the player will be asked a difficulty if the last option is selected.
