@@ -13,5 +13,5 @@ NOTE: NOT FINAL ART
 #Game Map
 
 #In Game UI
-![](https://drive.google.com/file/d/0B0sH9MdBriWLUDRHTmVWOWJPTWc/view?usp=sharing)
+![](https://lh3.googleusercontent.com/nQk60jiZk56-tyA-DJWUJ7FcLQwAzoppibNzT8sZsc8gxB-gYuQrBy9DXzYz8M1I_VS3bFCiJmyrW-o=w1920-h974-rw)
 
