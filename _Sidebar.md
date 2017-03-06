@@ -4,6 +4,6 @@
 * [UI Document](https://github.com/TinoTano/AoE_Project2/wiki)
 * [Audio Bible](https://github.com/TinoTano/AoE_Project2/wiki)
 * [Art Bible](https://github.com/TinoTano/AoE_Project2/wiki)
-* [Tech Document](https://github.com/TinoTano/AoE_Project2/wiki)
+* [Tech Document](https://github.com/TinoTano/AoE_Project2/wiki/Tech-Document)
 * [QA Plan](https://github.com/TinoTano/AoE_Project2/wiki)
 * [Production Plan](https://github.com/TinoTano/AoE_Project2/wiki)
