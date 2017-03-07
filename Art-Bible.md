@@ -14,4 +14,13 @@ In Gaia we store all the nature sprites and terrains.
 
 Miscelanious: We store all the UI elements.
 
-![Balrog](https://i.gyazo.com/766f1c79cca776a9fd8150393be28b7b.png)![Gandalf](https://i.gyazo.com/6ac50e75a7e47c3e13fc62ef9ee40f3f.png) 
+![battle](https://i.gyazo.com/1c570f9d412b675759c993a20ccde46b.png)![ring2](https://i.gyazo.com/8c08d9c5b5d331b3d2825bca304b64c8.png)
+
+
+
+## SpriteSheets
+![foght](https://i.gyazo.com/b679e3de3a68a2385d4b5b66d882a087.png)
+
+All character have five spritesheets(Attack, Idle, Move, Die, Corpse) and each spritesheet is organized by 5 lines(Directions).
+
+![srptesheet](https://i.gyazo.com/5f5ad137ac26a9ad56ddc9c013ae5dc5.png)
