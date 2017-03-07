@@ -2,6 +2,33 @@
 
 ##**Code Style**
 
+### Files name and structure
+
+File names with 1 word. Starting with capital letter:
+
+`Entity.cpp`
+
+File names with more than 1 word. Each word starting with capital letter and no space between them:
+
+`EntityManager.cpp` 
+
+Modules, entities and scenes are separed in 2 files (`.cpp` and `.h`).
+
+Classes with their variables and functions declarations are placed inside `.h` files and their definitions inside `.ccp` files:
+
+`Entity.h:
+
+class Entity
+{
+public:
+	Entity();
+	~Entity();
+	int GetEntityID() const;
+
+public:
+int entityID;
+}; 
+
 ##**Target Hardware**
 
 * **Platform:** PC
