@@ -7,7 +7,9 @@ Campaign or story mode lets the player load a previous campaign or start a brand
 Skirmish a game mode that allows the player to start a quick game against the machine. When this option is selected, several options will be customizable such as the race, the map and difficulty.
 ## c. Settings
 This option let's the player activate or deactivate the sound of the game and also changing the volume.
-## d. Quit
+## e. Credits
+When clicking here, a list of the memebers of the grup should appear. Each member with his name and role.
+## e. Quit
 The game is closed when this option is selected.
 
 Simple flow diagram:
