@@ -10,7 +10,7 @@ This option let's the player activate or deactivate the sound of the game and al
 The game is closed when this option is selected.
 
 Simple flow diagram:
-![](https://lh6.googleusercontent.com/gg2gwWQpUG_-VCrpECIQpFtaLk9ZNfO4JlrFrnQsuX3KUV3gjuk7fd7-jpqoJc3dhbX4DIgJhuSDILw=w1920-h974)
+![](https://lh4.googleusercontent.com/efHveaiZyAEBls4ZXhy4AlJS0jAdtIO-AWGWbHhGRZS-sqWBLv0AS9blyPShb3b2Svbx3jf45yH3t2A=w1680-h944)
 NOTE: NOT FINAL ART
 
 #Game Map
