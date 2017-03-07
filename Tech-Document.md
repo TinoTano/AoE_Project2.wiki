@@ -114,23 +114,22 @@ If function is short (like 10 lines or less), define it Inline.
 
 **Minimum Requirements:**
 
-* **OS:** Windows Vista, 7, 8 Pro+
+* **OS:** Windows 7, 8, 10
 
-* **Processor:** 1.2GHZ CPU
+* **Processor:** i3 or high CPU
 
-* **Memory:** 1 GB RAM
+* **Memory:** 2 GB RAM
 
-* **Graphics:** Direct X 9.0c Capable GPU
+* **Graphics:** OpenGL
 
-* **DirectX®:** 9.0c
-
-* **Hard Dr:** 2 GB HD space
+* **Hard Drive:** 2 GB HD space
 
 ##**Performance Budgets**
 
 ##**Branching Policy**
 
 * The branches will only be allowed if we are making many tasks at the same time and these are potentially conflicting.
+* While QA tests, a branch will be created to perform the corresponging tests.
 * Imform before creating and synching the branch to avoid problems.
 
 ##**Version List**
@@ -155,6 +154,5 @@ If function is short (like 10 lines or less), define it Inline.
 
 ### **Version 1.0 (GOLD):**
 
-##**Changelist**
-
-**Build Delivery Method**
+## **Build Delivery Method**
+When the version goals are reached and game is tested properly to ensure there are no errors. The new version will be uploaded to the [Release page](https://github.com/TinoTano/AoE_Project2/releases) with the next format: **Game Name: Version number**. 
