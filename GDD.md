@@ -272,10 +272,10 @@ _"You are [player name], a Gondor captain with the mission of obtaining the supp
 
 This will serve as a brief introduction to the CP and the goal of the game. 
 
-# Gameplay 
+# Navigation
 ### 6.1 Game menus 
 
-In the diagram below it can be seen the navigation menus and their relations. 
+In the diagram below it can be seen the gameplay related menus and their connections. 
 ![Game menus](http://i.imgur.com/LB5gt9Y.jpg) 
  
 ### 6.2 Starting the game 
