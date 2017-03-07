@@ -18,7 +18,7 @@ NOTE: NOT FINAL ART
 
 #Game Map
 
-#In Game UI
+#HUD
 ![](http://i.imgur.com/QOrtk8H.jpg)
 
 ### 1: 
