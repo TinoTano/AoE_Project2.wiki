@@ -127,32 +127,7 @@ Food pools are wildlife and thus, creatures. Those must be killed before being a
 
 Gathering speed is directly related to the proximity of the pools to the town center, the amount of workers assigned to exploit it, and the gathering speed of the villagers which can be increased via technologies and upgrades. 
 
-Name 
-Abundance (map) 
-Used mostly to 
-Pool 
-Wood 
-High 
-Structures 
-Trees 
-Gold 
-Average 
-Upgrades 
-Gold mines 
-Stone 
-Average 
-Structures 
-Quarries 
-Food 
-Average-low 
-Troops and villagers 
-Wildlife 
-Research points 
-None 
-Technologies 
-RP structures 
- 
-WoodImageImage 
+![resource table](http://i.imgur.com/GwUPuPj.png)
  
 It can be seen in the table above than food features low abundance, and RP none. The reason is because abundance on the table refers only to the amount of pools in the map at the start of the match. Both food and RP are expected to be obtained, by building farms and RP granting structures, respectively. 
  
@@ -345,3 +320,25 @@ If several troops are being selected at once, this tab will display buttons repr
 
 The minimap is displayed here, showing the currently explored map region and the elements on it. 
 There are as well some buttons with map-related actions. In clockwise order and starting from top-left: xxx, xxx 
+
+
+# Tables
+### 9.1 Legend
+
+![tables legend](http://i.imgur.com/LMNooCc.png)
+ 
+### 9.2 Troops table (Free People)
+
+![FP table](http://i.imgur.com/H1HkGN6.png)
+
+### 9.3 Troops table (Sauron Army)
+
+![SA table](http://i.imgur.com/xbnU9hH.png)
+
+### 9.4 Structures table (shared)
+
+![shared structures](http://i.imgur.com/Ylsbffk.png)
+
+### 9.5 Terrains table
+
+![terrains](http://i.imgur.com/BGsRSad.png)
