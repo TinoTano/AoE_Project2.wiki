@@ -17,7 +17,7 @@ NOTE: NOT FINAL ART
 #Game Map
 
 #In Game UI
-![](https://lh5.googleusercontent.com/UxSYusfbDAC1eBT0L3kSYYjJW5v-U_xg24Qa5KbGyfAcwi_EJJqvDNUKkiZENb6FhN9DwPM1rKFCuCc=w1680-h944-rw)
+![](http://i.imgur.com/QOrtk8H.jpg)
 
 ### 1: 
 This tab will show as buttons the current abilities of the selected troop or building.
