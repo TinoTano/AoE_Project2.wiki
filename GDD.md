@@ -140,12 +140,20 @@ To summon a unit it is needed: have built the corresponding military building, h
 There's a limit on how many spawned allied troops are in the battlefield, which is based in the number of habitations built. Each habitation allows ten troops, to a hard limit of 150 troops. 
 
 _Troop specific stats are displayed in the sections 6.2 and 6.3 of this document._ 
+
+![Imgur](http://i.imgur.com/tBzmihp.png)
+
+_Some idle troops with different types and aesthetics_
  
 ### 3.3.1 Villagers
 
 Villagers are troops available to all factions with the ability and specific purpose of gathering resources and building edifications, being to only troop able to do so. Villagers are able to fight, but they are extremely weak and will die quickly when engaged in combat with combat-focused troops. 
 
 Villagers take a critical role in the game, as they are the one and only way of gathering resources. The number of not idle villagers will directly relate to the amount of resources gained per second. 
+
+![Imgur](http://i.imgur.com/41WXUR6.png)
+
+_Villagers gathering resources_
  
 ### 3.4 Structures
 
@@ -158,6 +166,10 @@ If a structure receives enough damage to deplete it's hitpoints, it is destroyed
 A structure can't be placed too near of another building, regardless of the owner of each one. They can't be built over water, resource pools or troops, neither. 
 
 _Structure specific stats are displayed in the sections 6.4 and 6.3 of this document._
+
+![Imgur](http://i.imgur.com/7pKX2JH.jpg)
+
+_Some structures of the same type but different faction_
 
 ### 3.4.1 Building structures
 
@@ -184,6 +196,10 @@ Maps are territories holding resource pools, town centers and all game elements 
 Terrains represent different kinds of soil and apply effects to buildings and units over them depending on the terrain's nature.  
 
 _Terrain effects are displayed in the section 6.5 of this document_
+
+![Imgur](http://i.imgur.com/6xC9eLz.png)
+
+_Portion of a desertic map featuring different terrains_
  
 # New features 
 ### 4.1 Campaign map 
@@ -200,6 +216,10 @@ Each region is bound to three unique characteristics: map, quest and bonus effec
 Players will start the game already owning the region of Gondor. However, it won't grant any bonus effect. Before every match, it must be chosen which of the currently not controlled regions is  the target. Only if the following match is won, the region will now be controlled and the bonus granted. No matter the result, after the match has concluded players will be transported to CM so a new target can be chosen. 
 
 Only after all remaining regions are under player's control, Mordor region will  be unlocked to be targeted. This region is significantly harder than previous ones, and unlike the others, can only be beaten by completing the related quest.  
+
+![Imgur](http://i.imgur.com/39QXail.jpg)
+
+_Campaign Map at the start of a new game_
  
 ### 4.1.1 Two faction campaign (not confirmed)
 
@@ -339,6 +359,10 @@ There are as well some buttons with map-related actions. In clockwise order and 
 
 ![shared structures](http://i.imgur.com/Ylsbffk.png)
 
+_The time displayed in this table is taken with a single villager working on them. Doubling the number of workers would half construction time._
+
 ### 9.5 Terrains table
 
 ![terrains](http://i.imgur.com/BGsRSad.png)
+
+_*: from grphics.png_
