@@ -1,5 +1,5 @@
 # **Welcome to the Age Of The Rings wiki!**
-
+![Ttile](https://i.gyazo.com/2f8038a583a8c6bee6d14e67e6acd639.jpg)
 -- short description with a screenshot --
 
 # **Team members**
