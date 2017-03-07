@@ -27,7 +27,7 @@ If the selected element is a troop, it will show mostly combat related actions.
 If it's a structure, it will show available upgrades and troops to be bought.
 If it's a villager, it will show all currently researched structures.
 ### 2:
-In this tab appears the current state of the selected troop or building. This includes: name, current hitpoints and max hitpoints, ...
+In this tab appears the current state of the selected troop or building. This includes: name, current hitpoints and max hitpoints, etc.
 If several troops are being selected at once, this tab will display buttons representing each one of them, which can be clicked to select a certain unit.
 ### 3:
 The minimap is displayed here, showing the currently explored map region and the elements on it.
