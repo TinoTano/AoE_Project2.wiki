@@ -108,7 +108,8 @@ The following goals can be completed in order to strengthen the player's positio
 
 In the diagram below it can be seen the minimal core elements of the game, and their relation inside the gameplay loop. 
 
-![Gameplay Loop](http://imgur.com/s1wZyvz)
+
+![gameplay loop](http://i.imgur.com/s1wZyvz.png)
 
 In the following sections ,each one of the core elements and it's purpose inside the gameplay will be described in detail. 
  
@@ -278,8 +279,9 @@ This will serve as a brief introduction to the CP and the goal of the game.
 
 # Gameplay 
 ### 6.1 Game menus 
+
 In the diagram below it can be seen the navigation menus and their relations. 
-Image 
+![Game menus](http://i.imgur.com/LB5gt9Y.jpg) 
  
 ### 6.2 Starting the game 
 
@@ -320,7 +322,7 @@ The caps used in decision making (i.e. how many defensive troops are considered 
 ###  8.1 Match UI components
  
 When in a match, players will have access to several UI elements, divided in four sections: 
-Inserting Picture...
+![match UI](http://i.imgur.com/qkX0NMM.png)
  
 1. **Top-most tab**
 
