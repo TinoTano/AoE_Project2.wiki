@@ -8,7 +8,7 @@ Skirmish a game mode that allows the player to start a quick game against the ma
 This option let's the player activate or deactivate the sound of the game and also changing the volume.
 ## d. Quit
 The game is closed when this option is selected.
-
+![](http://imgur.com/a/VqT3W)
 Simple flow diagram:
 ![](https://lh4.googleusercontent.com/efHveaiZyAEBls4ZXhy4AlJS0jAdtIO-AWGWbHhGRZS-sqWBLv0AS9blyPShb3b2Svbx3jf45yH3t2A=w1680-h944)
 NOTE: NOT FINAL ART
