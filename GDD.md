@@ -108,7 +108,7 @@ The following goals can be completed in order to strengthen the player's positio
 
 In the diagram below it can be seen the minimal core elements of the game, and their relation inside the gameplay loop. 
 
-Image 
+![Gameplay Loop](http://imgur.com/s1wZyvz)
 
 In the following sections ,each one of the core elements and it's purpose inside the gameplay will be described in detail. 
  
