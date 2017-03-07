@@ -112,8 +112,6 @@ If function is short (like 10 lines or less), define it Inline.
 
 * **Platform:** PC
 
-**Minimum Requirements:**
-
 * **OS:** Windows 7, 8, 10
 
 * **Processor:** i3 or high CPU
