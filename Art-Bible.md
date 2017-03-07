@@ -14,7 +14,7 @@ In Gaia we store all the nature sprites and terrains.
 
 Miscelanious: We store all the UI elements.
 
-![battle](https://i.gyazo.com/1c570f9d412b675759c993a20ccde46b.png)![ring2](https://i.gyazo.com/8c08d9c5b5d331b3d2825bca304b64c8.png)
+![battle](https://i.gyazo.com/1c570f9d412b675759c993a20ccde46b.png)
 
 
 
