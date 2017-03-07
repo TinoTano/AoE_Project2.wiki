@@ -34,7 +34,7 @@ The minimap is displayed here, showing the currently explored map region and the
 There are as well some buttons with map-related actions.
 ### 4:
 On the left, it's displayed the amount of currently stored resources and current and max population.
-On the right, a series of buttons that will open three tabs.
+On the right, a series of buttons that will open three different tabs.
 ### 5:
 Here a label is displayed with a description of every element the mouse is on.
 ### 6:
