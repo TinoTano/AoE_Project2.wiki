@@ -1,4 +1,5 @@
 # Main Menu
+![](http://i.imgur.com/9Vy2uhk.jpg)
 The cursor will use the same sprites as the original Age of Empires. The background is changed to suit the new Lord Of The Rings environment, and also the buttons are redesigned. The options are:
 ## a. Campaign
 Campaign or story mode lets the player load a previous campaign or start a brand new one, the player will be asked a difficulty if the last option is selected.
@@ -8,7 +9,7 @@ Skirmish a game mode that allows the player to start a quick game against the ma
 This option let's the player activate or deactivate the sound of the game and also changing the volume.
 ## d. Quit
 The game is closed when this option is selected.
-![](http://i.imgur.com/9Vy2uhk.jpg)
+
 Simple flow diagram:
 ![](https://lh4.googleusercontent.com/efHveaiZyAEBls4ZXhy4AlJS0jAdtIO-AWGWbHhGRZS-sqWBLv0AS9blyPShb3b2Svbx3jf45yH3t2A=w1680-h944)
 NOTE: NOT FINAL ART
