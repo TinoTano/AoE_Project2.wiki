@@ -19,7 +19,7 @@
 
 # **Index**
 
-[**GDD**](https://github.com/TinoTano/AoE_Project2/wiki/Home)
+[**GDD**](https://github.com/TinoTano/AoE_Project2/wiki/GDD)
 
 [**UI Document**](https://github.com/TinoTano/AoE_Project2/wiki/UI-Document)
 
