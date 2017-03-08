@@ -1,6 +1,9 @@
 # **Welcome to the Age Of The Ring wiki!**
 ![Ttile](https://i.gyazo.com/2f8038a583a8c6bee6d14e67e6acd639.jpg)
+
 Age of the Ring is a PC strategy game featuring an Age of Empires 2 based gameplay inside the Lord of the Rings environment, with lots of new content to provide players an amazing experience like never before.
+
+Feel the fierce battles of the trilogy between the free people and the Sauron army during the game campaign and play with the heroes of the middle earth.
 
 # **Team members**
 
