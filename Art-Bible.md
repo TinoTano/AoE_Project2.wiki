@@ -3,7 +3,10 @@
 
 Age Of The Ring is a game based on a detailed pixel art. The middle Earth is a big place with different enviroments, ones with forests, rivers, mountains cliffs; others with death vegetation, dried terrains with vulcans, lava and ashes.
 
-           ![AoE2Map](http://68.media.tumblr.com/735f8813d231318451c335bb4b891c68/tumblr_nonm5uefg91t7b5qro1_1280.jpg)
+![AoE2Map](http://68.media.tumblr.com/735f8813d231318451c335bb4b891c68/tumblr_nonm5uefg91t7b5qro1_1280.jpg)
+
+##Colour Palette
+In our game we have different colour palettes. However we can separate them in two big groups, the ones for the FreePeople and the ones for the SauronArmy.
 
 ## How it is organized 
 
