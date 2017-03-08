@@ -322,7 +322,7 @@ When in a match, players will have access to several UI elements, divided in fou
 1. **Top-most tab**
 
      * On the left, it's displayed the amount of currently stored resources and current and max population.  
-     * On the right, a series of buttons that will open the following tabs, from left to right: xxx, xxx, xxx. 
+     * On the right, a series of buttons that will open the following tabs, from left to right: objectives, technology, chat, diplomacy and menu.  
  
 2. **Left bottom tab** 
 
