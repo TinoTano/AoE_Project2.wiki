@@ -1,6 +1,6 @@
 # Table of Contents
-* [AoE Analysis](https://github.com/TinoTano/AoE_Project2/wiki/Age-of-Empires-analysis)
 * [Home](https://github.com/TinoTano/AoE_Project2/wiki)
+* [AoE Analysis](https://github.com/TinoTano/AoE_Project2/wiki/Age-of-Empires-analysis)
 * [GDD](https://github.com/TinoTano/AoE_Project2/wiki/GDD)
 * [UI Document](https://github.com/TinoTano/AoE_Project2/wiki/UI-Document)
 * [Audio Bible](https://github.com/TinoTano/AoE_Project2/wiki/Audio-Bible)
