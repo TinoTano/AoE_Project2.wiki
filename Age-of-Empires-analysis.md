@@ -25,3 +25,12 @@ Age of Empire2 uses the same game engine and similar code to its predecessor, al
 **PlayStation 2**: November 2, 2001.
 
 **Windows (HD Edition)**: April 9, 2013
+
+### Original Technical Profile:
+CPU: Multimedia PC with Pentium 166MHz or higher processor
+RAM: 32 MB
+GPU: Super VGA with 2 MB of video memory
+OS: Microsoft® Windows® 95/98/Me/XP/NT 4.0 with service pack 5.
+Store: 200 MB of hard disk space; additional 100 MB of hard disk space for swap file
+Sound: Sound card, speakers or headphones required for audio.
+Resolution: Super VGA monitor supporting 800x600 resolution.
