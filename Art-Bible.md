@@ -1,10 +1,11 @@
-# AGE OF THE RING: ART BIBLE 
+## Analysis Of The Enviroment
 
-**How Age of the Ring is ambiented:** 
-The art of Age of the Ring is basically a very detailed pixel art.
-![AoE2Map](https://i.ytimg.com/vi/iP0v51uyP2g/maxresdefault.jpg)
 
-**How it is organized:** 
+Age Of The Ring is a game based on a detailed pixel art. The middle Earth is a big place with different enviroments, ones with forests, rivers, mountains cliffs; others with death vegetation, dried terrains with vulcans, lava and ashes.
+
+           ![AoE2Map](http://68.media.tumblr.com/735f8813d231318451c335bb4b891c68/tumblr_nonm5uefg91t7b5qro1_1280.jpg)
+
+## How it is organized 
 
 Our Art is organized in 4 groups, the FreePeople, The SauronArmy, Gaia and Miscelanious. 
 
