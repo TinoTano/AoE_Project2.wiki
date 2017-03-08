@@ -1,4 +1,4 @@
-Age Of Empires 2 soundtrack was composed by Stephen Rippy & Kevin McMullan., who wanted to give the game the ambientation of diferent eras. Since our game will be about Lord Of The Ring, we will take the music from the movie, to give the game a proper enviroment.
+Age Of Empires 2 soundtrack was composed by Stephen Rippy & Kevin McMullan., who wanted to give the game the ambientation of diferent eras. Since our game will be about Lord Of The Ring,  we will take the music from the movie, composed by Howard Shore, to give the game a proper enviroment.
 
 ![](https://camo.githubusercontent.com/81eebed0154707ab225718a24f212024fb807cbd/687474703a2f2f692e696d6775722e636f6d2f3956793275686b2e6a7067)  
 On the main screen we will use this track: Thefellowshiptheme.
