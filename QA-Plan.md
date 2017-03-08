@@ -24,14 +24,17 @@ However, after the alpha version QA will be critical. All the features will be f
 ___
 
 ##QA Workflows
-
+###From Pre-Production to Vertical Slice
 ![](http://i.imgur.com/gMRG3jP.jpg)
 
+During the most early phases of the development the team will be following this workflow. As seen in the diagram, the features implementation will have a high importance here. Because of this reason, and adding the fact that during this time the QA team will be relatively small, there will be needed a very strict issues tracking.
+
+Regardless that the main objective here is to implement the futures that will be in the final version of the game, critical errors that are causing problems to other tasks should have a high priority over minor game features.
 
 ###Alpha & Gold
 ![](http://i.imgur.com/gCLHi72.jpg)
 
-For the Alpha version will be following a slightly different workflow, more focused in fixing the bugs the game has before than implementing new features. Also as showed in the diagram, bugs with very high priority and critical impact, like game crashes, will be before everything. If the problem is too important to let it for later in the development, some features development could be stopped  in order to solve this conflict. 
+For the Alpha version we will be following a slightly different workflow, more focused in fixing the bugs the game has before than implementing new features. Also as showed in the diagram, bugs with very high priority and critical impact, like game crashes, will be before everything. If the problem is too important to let it for later in the development, some features development could be stopped  in order to solve this conflict. 
 
 During the development of the Gold version, development freeze will have already happened, so no new features will be developed and the whole team will be fixing bugs.
 
@@ -45,3 +48,4 @@ Some important facts are that we will always work first on things that already e
 ___
 
 ##Development Freeze
+The Development Freeze will happen in **May 7th**. After this date no more new features will be allowed and the whole team will be focused in the bug solving task in order to have the game ready for the releasement.
