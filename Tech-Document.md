@@ -142,13 +142,14 @@ Solve memory leaks.
 
 **Map drawing:** <= 8ms.
 
-**Entities drawing and logic:** <= 3ms.
+**Entities drawing and their logic:** <= 3ms.
 
-**Particles drawing and logic:** <= 1ms.
+**Particles drawing and their logic:** <= 1ms.
+
+**Audio:** <= 1ms.
 
 **UI:** <= 3ms.
 
-**Audio:** <= 1ms.
 
 ##**Branching Policy**
 
