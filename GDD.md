@@ -370,3 +370,5 @@ _The time displayed in this table is taken with a single villager working on the
 ![terrains](http://i.imgur.com/BGsRSad.png)
 
 _*: from graphics.drs_
+
+[[Back to top|https://github.com/TinoTano/AoE_Project2/wiki/GDD#content-index]]
