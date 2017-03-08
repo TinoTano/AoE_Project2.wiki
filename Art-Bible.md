@@ -8,6 +8,10 @@ Age Of The Ring is a game based on a detailed pixel art. The middle Earth is a b
 ##Colour Palette
 In our game we have different colour palettes. However we can separate them in two big groups, the ones for the FreePeople and the ones for the SauronArmy.
 
+![palettes](https://i.gyazo.com/ade768fc64941d38be095d5552e42204.png)
+
+We can see that the palette on the right is more colourful since is for the FreePeople and the one for the SauronArmy is darker.
+
 ## How it is organized 
 
 Our Art is organized in 4 groups, the FreePeople, The SauronArmy, Gaia and Miscelanious. 
