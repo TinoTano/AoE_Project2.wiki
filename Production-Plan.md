@@ -12,7 +12,8 @@ You can see the gantt chart and time estimated and used in each task in the foll
 
 
 ## Risk and contingency list
-
+ In the following image there are the main risks we are going to face during game production, how we are going to avoid those problems and how we will act if one of those happen:
 ![Image](http://i.imgur.com/GBgqtFj.jpg)
+You can see also the list in the link provided in the first section of this page.
 
 ## Record of the meetings
