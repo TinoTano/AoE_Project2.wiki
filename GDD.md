@@ -3,55 +3,55 @@
  
 1. [[Introduction|https://github.com/TinoTano/AoE_Project2/wiki/GDD#introduction]]   
 1.1 [[Game concept|https://github.com/TinoTano/AoE_Project2/wiki/GDD/#11-game-concept]]   
-1.2 Game pillars    
-1.3 About the team
+1.2 Game pillars|]]    
+1.3 About the team|]]    
  
-2. Game goals     
-2.1 Game progression (campaign)    
-2.2 Game progression (match)      
-2.2.1 Minor goals   
+2. Game goals     |]]    
+2.1 Game progression (campaign)    |]]    
+2.2 Game progression (match)     |]]     
+2.2.1 Minor goals   |]]    
  
-3. Core elements      
-3.1 Gameplay loop      
-3.2 Resources     
-3.3 Troops     
-3.3.1 Villagers     
-3.4 Structures     
-3.4.1 Building structures     
-3.5 Upgrades     
-3.6 Map and terrains     
+3. Core elements      |]]    
+3.1 Gameplay loop|]]          
+3.2 Resources|]]    
+3.3 Troops|]]         
+3.3.1 Villagers   |]]      
+3.4 Structures     |]]    
+3.4.1 Building structures    |]]     
+3.5 Upgrades     |]]    
+3.6 Map and terrains    |]]     
  
-4. New features      
-4.1 Campaign map      
-4.1.1 Two factions campaign (not confirmed)     
-4.2 Heroes     
-4.2.1 Hero Skills (not confirmed)    
-4.3 Request alliance      
-4.3.1 Free peoples       
-4.3.2 Sauron Army          
-4.4 Squads    
+4. New features      |]]    
+4.1 Campaign map      |]]    
+4.1.1 Two factions campaign (not confirmed)     |]]    
+4.2 Heroes     |]]    
+4.2.1 Hero Skills (not confirmed)    |]]    
+4.3 Request alliance      |]]    
+4.3.1 Free peoples       |]]    
+4.3.2 Sauron Army          |]]    
+4.4 Squads    |]]    
 
-5. Storyline    
-5.1 Game narrative
+5. Storyline    |]]    
+5.1 Game narrative|]]    
  
-6. Navigation     
-6.1 Game menus      
-6.2 Starting the game (Campaign)     
-6.3 Setting the match (Skirmish)     
-6.3.1 Match resolution     
-6.4 Settings tab     
+6. Navigation     |]]    
+6.1 Game menus      |]]    
+6.2 Starting the game (Campaign)    |]]     
+6.3 Setting the match (Skirmish)    |]]     
+6.3.1 Match resolution     |]]    
+6.4 Settings tab     |]]    
  
-7. AI and enemies     
-7.1 AI flow diagram     
+7. AI and enemies     |]]    
+7.1 AI flow diagram     |]]    
  
-8. User Interface (UI)      
-8.1 Match UI components      
+8. User Interface (UI)     |]]     
+8.1 Match UI components     |]]     
  
-9. Tables     
-9.1 Troop table (Free peoples)     
-9.2 Troop table (Sauron army)     
-9.3 Structure table (Shared)    
-9.4 Terrain table      
+9. Tables     |]]    
+9.1 Troop table (Free peoples)     |]]    
+9.2 Troop table (Sauron army)     |]]    
+9.3 Structure table (Shared)    |]]    
+9.4 Terrain table      |]]    
  
  
  
