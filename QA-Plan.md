@@ -4,7 +4,7 @@ The objectives of QA in this project will be mainly two:
 *  Have a playable and stable build in every realase. 
 *  Make a fun and enjoyable game for the players.
 
-During the first part of the development the QA will be mainly focused in the stabilization. Thanks to that, future build will be more secure and the team will be able to progress faster. It won't be until the release **v ???** when QA will also focus on the fun aspect of the game. 
+During the first part of the development the QA will be mainly focused in the stabilization. Thanks to that, future build will be more secure and the team will be able to progress faster. It won't be until the release v0.5 when QA will also focus on the fun aspect of the game. 
 
 The level of quality will be as high as possible but due to the magnitude of the project and the limitations on time, people and resources there will be a priority list on issues:
 * The game is not playable (Game crashing bugs, build not working...) - NOT ACCEPTED
