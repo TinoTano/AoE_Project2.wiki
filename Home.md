@@ -19,6 +19,8 @@
 
 # **Index**
 
+[**Age of Empires Analysis**](https://github.com/TinoTano/AoE_Project2/wiki/Age-of-Empires-analysis)
+
 [**GDD**](https://github.com/TinoTano/AoE_Project2/wiki/GDD)
 
 [**UI Document**](https://github.com/TinoTano/AoE_Project2/wiki/UI-Document)
