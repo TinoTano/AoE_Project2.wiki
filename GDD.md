@@ -1,57 +1,59 @@
  
 # Content index 
  
+
 1. [[Introduction|https://github.com/TinoTano/AoE_Project2/wiki/GDD#introduction]]   
 1.1 [[Game concept|https://github.com/TinoTano/AoE_Project2/wiki/GDD/#11-game-concept]]   
-1.2 Game pillars|]]    
-1.3 About the team|]]    
+1.2 [[Game pillars|https://github.com/TinoTano/AoE_Project2/wiki/GDD#12-game-pillars]]    
+1.3 [[About the team|https://github.com/TinoTano/AoE_Project2/wiki/GDD#13-about-the-team]]    
  
-2. Game goals     |]]    
-2.1 Game progression (campaign)    |]]    
-2.2 Game progression (match)     |]]     
-2.2.1 Minor goals   |]]    
+2. [[Game goals|https://github.com/TinoTano/AoE_Project2/wiki/GDD#game-goals]]    
+2.1 [[Game progression (campaign)    |https://github.com/TinoTano/AoE_Project2/wiki/GDD#21-game-progression-campaign]]    
+2.2 [[Game progression (match)     |https://github.com/TinoTano/AoE_Project2/wiki/GDD#22-game-progression-match]]     
+2.2.1 [[Minor goals   |https://github.com/TinoTano/AoE_Project2/wiki/GDD#221-minor-goals]]    
  
-3. Core elements      |]]    
-3.1 Gameplay loop|]]          
-3.2 Resources|]]    
-3.3 Troops|]]         
-3.3.1 Villagers   |]]      
-3.4 Structures     |]]    
-3.4.1 Building structures    |]]     
-3.5 Upgrades     |]]    
-3.6 Map and terrains    |]]     
+3. [[Game elements      |https://github.com/TinoTano/AoE_Project2/wiki/GDD#game-elements]]    
+3.1 [[Gameplay loop|https://github.com/TinoTano/AoE_Project2/wiki/GDD#31-gameplay-loop]]          
+3.2 [[Resources|https://github.com/TinoTano/AoE_Project2/wiki/GDD#32-resources]]    
+3.3 [[Troops|https://github.com/TinoTano/AoE_Project2/wiki/GDD#33-troops]]         
+3.3.1 [[Villagers   |https://github.com/TinoTano/AoE_Project2/wiki/GDD#331-villagers]]      
+3.4 [[Structures     |https://github.com/TinoTano/AoE_Project2/wiki/GDD#34-structures]]    
+3.4.1 [[Building structures    |https://github.com/TinoTano/AoE_Project2/wiki/GDD#34-structures]]     
+3.5 [[Upgrades     |https://github.com/TinoTano/AoE_Project2/wiki/GDD#35-upgrades-and-technologies]]    
+3.6 [[Map and terrains    |https://github.com/TinoTano/AoE_Project2/wiki/GDD#36-map-and-terrains]]     
  
-4. New features      |]]    
-4.1 Campaign map      |]]    
-4.1.1 Two factions campaign (not confirmed)     |]]    
-4.2 Heroes     |]]    
-4.2.1 Hero Skills (not confirmed)    |]]    
-4.3 Request alliance      |]]    
-4.3.1 Free peoples       |]]    
-4.3.2 Sauron Army          |]]    
-4.4 Squads    |]]    
+4. [[New features      |https://github.com/TinoTano/AoE_Project2/wiki/GDD#new-features]]    
+4.1 [[Campaign map      |https://github.com/TinoTano/AoE_Project2/wiki/GDD#41-campaign-map]]    
+4.1.1 [[Two factions campaign (not confirmed)     |https://github.com/TinoTano/AoE_Project2/wiki/GDD#411-two-faction-campaign-not-confirmed]]    
+4.2 [[Heroes     |https://github.com/TinoTano/AoE_Project2/wiki/GDD#42-heroes]]    
+4.2.1 [[Hero Skills (not confirmed)    |https://github.com/TinoTano/AoE_Project2/wiki/GDD#421-hero-skills-not-confirmed]]    
+4.3 [[Request alliance      |https://github.com/TinoTano/AoE_Project2/wiki/GDD#43-request-alliance]]    
+4.3.1 [[Free peoples       |https://github.com/TinoTano/AoE_Project2/wiki/GDD#431-free-peoples]]    
+4.3.2 [[Sauron Army          |https://github.com/TinoTano/AoE_Project2/wiki/GDD#432-sauron-army]]    
+4.4 [[Squads    |https://github.com/TinoTano/AoE_Project2/wiki/GDD#44-squads]]    
 
-5. Storyline    |]]    
-5.1 Game narrative|]]    
+5. [[Storyline    |https://github.com/TinoTano/AoE_Project2/wiki/GDD#storyline]]    
+5.1 [[Game narrative|https://github.com/TinoTano/AoE_Project2/wiki/GDD#51-game-narrative]]    
  
-6. Navigation     |]]    
-6.1 Game menus      |]]    
-6.2 Starting the game (Campaign)    |]]     
-6.3 Setting the match (Skirmish)    |]]     
-6.3.1 Match resolution     |]]    
-6.4 Settings tab     |]]    
+6. [[Navigation     |https://github.com/TinoTano/AoE_Project2/wiki/GDD#navigation]]    
+6.1 [[Game menus      |https://github.com/TinoTano/AoE_Project2/wiki/GDD#61-game-menus]]    
+6.2 [[Starting the game (Campaign)    |https://github.com/TinoTano/AoE_Project2/wiki/GDD#62-starting-the-game]]     
+6.3 [[Setting the match (Skirmish)    |https://github.com/TinoTano/AoE_Project2/wiki/GDD#621-setting-the-match-skirmish]]     
+6.3.1 [[Match resolution     |https://github.com/TinoTano/AoE_Project2/wiki/GDD#63-match-resolution]]    
+6.4 [[Settings tab     |]]    
  
-7. AI and enemies     |]]    
-7.1 AI flow diagram     |]]    
+7. [[AI and enemies     |https://github.com/TinoTano/AoE_Project2/wiki/GDD#ai-and-enemies]]    
+7.1 [[AI flow diagram     |https://github.com/TinoTano/AoE_Project2/wiki/GDD#71-ai-flow-diagram]]    
  
-8. User Interface (UI)     |]]     
-8.1 Match UI components     |]]     
+8. [[User Interface (UI)     |https://github.com/TinoTano/AoE_Project2/wiki/GDD#user-interface-ui]]     
+8.1 [[Match UI components     |https://github.com/TinoTano/AoE_Project2/wiki/GDD#81-match-ui-components]]     
  
-9. Tables     |]]    
-9.1 Troop table (Free peoples)     |]]    
-9.2 Troop table (Sauron army)     |]]    
-9.3 Structure table (Shared)    |]]    
-9.4 Terrain table      |]]    
+9. [[Tables     |https://github.com/TinoTano/AoE_Project2/wiki/GDD#tables]]    
+9.1 [[Legend|https://github.com/TinoTano/AoE_Project2/wiki/GDD#91-legend]]  
+9.2 [[Troop table (Free peoples)     |https://github.com/TinoTano/AoE_Project2/wiki/GDD#92-troops-table-free-people]]  
+9.3 [[Troop table (Sauron army)     |https://github.com/TinoTano/AoE_Project2/wiki/GDD#93-troops-table-sauron-army]]     
+9.4 [[Structure table (Shared)    |https://github.com/TinoTano/AoE_Project2/wiki/GDD#94-structures-table-shared]]    
+9.5 [[Terrain table      |https://github.com/TinoTano/AoE_Project2/wiki/GDD#95-terrains-table]]    
  
  
  
@@ -138,8 +140,9 @@ Troops are characters under player's control, able to travel and discover the ma
 To summon a unit it is needed: have built the corresponding military building, have the troop unlocked,  have the required amount of resources and wait a certain amount of time (troop cooldown). 
 
 There's a limit on how many spawned allied troops are in the battlefield, which is based in the number of habitations built. Each habitation allows ten troops, to a hard limit of 150 troops. 
+ 
 
-_Troop specific stats are displayed in the sections 6.2 and 6.3 of this document._ 
+_Troop specific stats are displayed in the sections [[6.2|https://github.com/TinoTano/AoE_Project2/wiki/GDD#92-troops-table-free-people]] and [[6.3|https://github.com/TinoTano/AoE_Project2/wiki/GDD#93-troops-table-sauron-army]] of this document._ 
 
 ![Imgur](http://i.imgur.com/tBzmihp.png)
 
@@ -165,7 +168,8 @@ If a structure receives enough damage to deplete it's hitpoints, it is destroyed
 
 A structure can't be placed too near of another building, regardless of the owner of each one. They can't be built over water, resource pools or troops, neither. 
 
-_Structure specific stats are displayed in the sections 6.4 and 6.3 of this document._
+
+_Structure specific stats are displayed in the sections [[6.4|https://github.com/TinoTano/AoE_Project2/wiki/GDD#94-structures-table-shared]] of this document._
 
 ![Imgur](http://i.imgur.com/7pKX2JH.jpg)
 
@@ -195,7 +199,8 @@ Maps are territories holding resource pools, town centers and all game elements 
 
 Terrains represent different kinds of soil and apply effects to buildings and units over them depending on the terrain's nature.  
 
-_Terrain effects are displayed in the section 6.5 of this document_
+
+_Terrain effects are displayed in the section [[6.5|https://github.com/TinoTano/AoE_Project2/wiki/GDD#95-terrains-table]] of this document_
 
 ![Imgur](http://i.imgur.com/6xC9eLz.png)
 
