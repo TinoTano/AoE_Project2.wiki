@@ -36,3 +36,5 @@ With this terrains you will be able to generate every map you'd like.
 All character have five spritesheets(Attack, Idle, Move, Die, Corpse) and each spritesheet is organized by 5 lines(Directions).
 
 ![srptesheet](https://i.gyazo.com/45ba3dcd5012afc34f0f04724152adc7.png)
+
+As you can see the animations have between 10 to 15 frames per direction, making the exeption of the buildings that only have one sprite.
