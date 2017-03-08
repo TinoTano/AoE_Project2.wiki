@@ -24,7 +24,11 @@ Miscelanious: We store all the UI elements.
 
 ![battle](https://i.gyazo.com/1c570f9d412b675759c993a20ccde46b.png)
 
+## Terrains
 
+With this terrains you will be able to generate every map you'd like.
+
+![](https://i.gyazo.com/03b33442305e3c6391218a2829aa32cf.png)
 
 ## SpriteSheets
 ![foght](https://i.gyazo.com/b679e3de3a68a2385d4b5b66d882a087.png)
