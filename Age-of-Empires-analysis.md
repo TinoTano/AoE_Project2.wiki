@@ -20,6 +20,8 @@ _Age of Empires 2: The Age of Kings_ was developed by Ensemble Studios and publi
 
 Age of Empire2 uses the same game engine and similar code to its predecessor, also the development of the sequel (The Age of Empires 2) took a year longer than expected. 
 ### Release Dates:
-**Windows, Mac OS**: September 30, 1999
-**PlayStation 2**: November 2, 2001
+**Windows, Mac OS**: September 30, 1999.
+
+**PlayStation 2**: November 2, 2001.
+
 **Windows (HD Edition)**: April 9, 2013
