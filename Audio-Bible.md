@@ -5,7 +5,7 @@ On the main screen we will use this track: Thefellowshiptheme.
 
 Link to the music: https://drive.google.com/drive/u/0/folders/0ByE6XpibkkZaNDluc2luRXF0MlU
 
-For the Campain Menú we will use this tracks: Historyofthering, evilofthering, seductionofthering, fateofthering.
+For the Campain Menú we will use this tracks: OneRing_History, OneRing_Seduction.
 
 Link to the music: https://drive.google.com/drive/u/0/folders/0ByE6XpibkkZaNDluc2luRXF0MlU
 
