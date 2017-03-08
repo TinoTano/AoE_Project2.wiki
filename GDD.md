@@ -40,7 +40,6 @@
 6.2 [[Starting the game (Campaign)    |https://github.com/TinoTano/AoE_Project2/wiki/GDD#62-starting-the-game]]     
 6.3 [[Setting the match (Skirmish)    |https://github.com/TinoTano/AoE_Project2/wiki/GDD#621-setting-the-match-skirmish]]     
 6.3.1 [[Match resolution     |https://github.com/TinoTano/AoE_Project2/wiki/GDD#63-match-resolution]]    
-6.4 [[Settings tab     |]]    
  
 7. [[AI and enemies     |https://github.com/TinoTano/AoE_Project2/wiki/GDD#ai-and-enemies]]    
 7.1 [[AI flow diagram     |https://github.com/TinoTano/AoE_Project2/wiki/GDD#71-ai-flow-diagram]]    
@@ -300,7 +299,7 @@ Once the player has set the specifications as he desires, the button "start" of 
 
 In the Match Summary tab it will be shown statistics and data about a match just won or lost. These statistics include: winner (team), view of the whole map without FOW, number of troops spawned and killed, resource income through time […] 
 Once the player has checked all relevant data, he must close this tab to go back to main menu.  
- 
+
 # AI and enemies 
 ### 7.1 AI flow diagram 
 
