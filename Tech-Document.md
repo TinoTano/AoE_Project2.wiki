@@ -126,13 +126,25 @@ If function is short (like 10 lines or less), define it Inline.
 
 ##**Performance Budgets**
 
-**Tools to test game performance:**
+###**Tools to test game performance:**
 
 [Brofiler](http://www.brofiler.com/)
 Performance timing.
 
 [Dr. Memory](http://www.drmemory.org/)
 Solve memory leaks.
+
+###**Budget acceptance:**
+
+**Game start (Modules initialization):** < 5000ms.
+
+*Game runs at a capped 60 fps. 16ms for each frame*
+
+**Map drawing:** <= 8ms.
+**Entities drawing and logic:** <= 3ms.
+**Particles drawing and logic:** <= 1ms.
+**UI:** <= 3ms.
+**Audio:** <= 1ms.
 
 ##**Branching Policy**
 
