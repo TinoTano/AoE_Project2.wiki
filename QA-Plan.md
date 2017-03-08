@@ -1,3 +1,4 @@
+Quality Assurance is always needed in projects to make sure the final product achieves everything requested in order to be a valid product. Here there are defined all the aspects of QA of this project.
 ## Quality Objectives
 The objectives of QA in this project will be mainly two:
 *  Have a playable and stable build in every realase. 
@@ -13,10 +14,16 @@ The level of quality will be as high as possible but due to the magnitude of the
 
 The priority will determine the order the team will solve these errors. 
 
+___
+
 ## QA Team
 During all the development QA will be needed, but in the very early stages the implementation of new feature will be more critical. Due to this fact, less time will be spent on QA (~2-3 people).
 
 However, after the alpha version QA will be critical. All the features will be finished so the full team will be able to test of the Quality Objectives are going to be met (6 people).
 
+___
 
-![](http://imgur.com/a/bie5i)
+##QA Workflows
+![](http://i.imgur.com/gMRG3jP.jpg)
+![](http://i.imgur.com/gCLHi72.jpg)
+![](http://i.imgur.com/OP2D62S.jpg)
