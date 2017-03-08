@@ -71,7 +71,7 @@ The following are the main focus and target of the team to accomplish while deve
 * **Challenge**: easy to learn, hard to master. AI will be implemented so players must use cunning and smart tactics to achieve victory.  
 * **Immersion**: maps based in the movies scenes, totally new factions, troops and buildings and OS music so the game transports the player into the LOTR world. 
  
-**1.3 About the team**
+### 1.3 About the team
 
 We are Nemesis Studios, a team of young developers[…] 
  
@@ -365,4 +365,4 @@ _The time displayed in this table is taken with a single villager working on the
 
 ![terrains](http://i.imgur.com/BGsRSad.png)
 
-_*: from grphics.png_
+_*: from graphics.png_
