@@ -9,14 +9,14 @@ You can see the gantt chart and time estimated and used in each task in the foll
 
 ## Milestones
 
-*February 26 - Base code adapted to c++ standard library.
-*March 5 - Have two villagers pathfinding in a test map.
-*March 19 - Now you can obtain resources with villagers.
-*April 2 - Vertical Slice: You can create troops, fight with friendly enemies and most basic buildings are created. FOW.
-*April 9 - Final map implemented and quests working.
-*May 7 - Troops & buildings diversity and advanced AI.
-*May 14 - Alpha: Final game with some bugs. Game must be funny to play.
-*May 28 - Gold: Game polished and ready to deliver.
+* February 26 - Base code adapted to c++ standard library.
+* March 5 - Have two villagers pathfinding in a test map.
+* March 19 - Now you can obtain resources with villagers.
+* April 2 - Vertical Slice: You can create troops, fight with friendly enemies and most basic buildings are created. FOW.
+* April 9 - Final map implemented and quests working.
+* May 7 - Troops & buildings diversity and advanced AI.
+* May 14 - Alpha: Final game with some bugs. Game must be funny to play.
+* May 28 - Gold: Game polished and ready to deliver.
 
 ## Risk and contingency list
  In the following image there are the main risks we are going to face during game production, how we are going to avoid those problems and how we will act if one of those happen:
