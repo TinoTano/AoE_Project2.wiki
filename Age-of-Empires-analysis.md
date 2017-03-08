@@ -14,7 +14,13 @@ Age of Empires II is the sequel to the real-time strategy game Age of Empires, f
 Age Of Empires 2 topped sales charts in USA, South Korea, Japan, Germany, France, United Kingdom and Australia. And spent two years and eight months on top 20 sales list.
 Critics "universally acclaimed" the game and is still considered one of the best games ever released in history. It has a 92/100 in metacritic consequence of a long list of excellent review scores.
 ## Technical Profile:
-
+CPU: Multimedia PC with Pentium 166MHz or higher processor
+RAM: 32 MB
+GPU: Super VGA with 2 MB of video memory
+OS: Microsoft® Windows® 95/98/Me/XP/NT 4.0 with service pack 5.
+Store: 200 MB of hard disk space; additional 100 MB of hard disk space for swap file
+Sound: Sound card, speakers or headphones required for audio.
+Resolution: Super VGA monitor supporting 800x600 resolution.
 ## Game History:
 _Age of Empires 2: The Age of Kings_ was developed by Ensemble Studios and published by Microsoft in 1999. _The Conqueres_ (expasion) came out in 2000. Its prequel _Age of Empires_ came out in 1997 and its sequel _Age Of Empires 3_ in 2005. A spin-off called _Age of Mythology_ was launched in 2002. And a remake version of AoE2 called _Age of Empires II HD Edition_ was made in 2013, it had a total of three expanisions: _The Forgotten_, _The African Kingdoms_ and _Rise Of The Rajas_.
 
@@ -25,12 +31,3 @@ Age of Empire2 uses the same game engine and similar code to its predecessor, al
 **PlayStation 2**: November 2, 2001.
 
 **Windows (HD Edition)**: April 9, 2013
-
-### Original Technical Profile:
-CPU: Multimedia PC with Pentium 166MHz or higher processor
-RAM: 32 MB
-GPU: Super VGA with 2 MB of video memory
-OS: Microsoft® Windows® 95/98/Me/XP/NT 4.0 with service pack 5.
-Store: 200 MB of hard disk space; additional 100 MB of hard disk space for swap file
-Sound: Sound card, speakers or headphones required for audio.
-Resolution: Super VGA monitor supporting 800x600 resolution.
