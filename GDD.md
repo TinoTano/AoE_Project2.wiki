@@ -365,4 +365,4 @@ _The time displayed in this table is taken with a single villager working on the
 
 ![terrains](http://i.imgur.com/BGsRSad.png)
 
-_*: from graphics.png_
+_*: from graphics.drs_
