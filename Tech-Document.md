@@ -136,23 +136,65 @@ If function is short (like 10 lines or less), define it Inline.
 
 ### **Version 0.1:**
 
+* Basic map.
+* Unit selection.
+* Unit moving with pathfinding.
+* Unit idle/walk/attack/die animations.
+
 ### **Version 0.2:**
+
+* Camera moving with cursor.
+* Added enemy unit and bulding.
+* Basic combat between fiendly units and enemies.
+* Multiple units selection.
 
 ### **Version 0.3:**
 
+* Scene HUD (not functional).
+* Prototype of a real game map.
+* Resources (visual).
+
 ### **Version 0.4:**
 
-### **Version 0.5 (Vertical Slice):**
+* Resources gathering.
+* Units creation with resources.
+* Camera culling.
+
+### **Version 0.5 (Prototype):**
+
+* Player base and enemy base with basic buildings/units to recreate real game level.
+* Basic enemy IA (resources gathering and units creation).
+* Display units/buildings images and stats in HUD.
+* Game win/lose condition (Base destroyed).
+* Different scenes with transitions (menu -> level -> level ended -> menu).
 
 ### **Version 0.6:**
 
+* Different modes implemented (campaing and battle).
+* Area selection in campaign.
+* Fog of war.
+
 ### **Version 0.7:**
+
+* Advanced enemy IA.
+* Heroes implemented.
+* Area conquist.
 
 ### **Version 0.8:**
 
+* Sounds.
+* Particles.
+* Settings.
+
 ### **Version 0.9 (Alpha):**
 
+* Full working game HUD.
+* Save/Load.
+
 ### **Version 1.0 (GOLD):**
+
+* Game completed.
+* Bugs fixed.
 
 ## **Build Delivery Method**
 When the version goals are reached and game is tested properly to ensure there are no errors. The new version will be uploaded to the [Release page](https://github.com/TinoTano/AoE_Project2/releases) with the next format: **Game Name: Version number**. 
