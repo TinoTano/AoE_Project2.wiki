@@ -35,4 +35,4 @@ With this terrains you will be able to generate every map you'd like.
 
 All character have five spritesheets(Attack, Idle, Move, Die, Corpse) and each spritesheet is organized by 5 lines(Directions).
 
-![srptesheet](https://i.gyazo.com/5f5ad137ac26a9ad56ddc9c013ae5dc5.png)
+![srptesheet](https://i.gyazo.com/45ba3dcd5012afc34f0f04724152adc7.png)
