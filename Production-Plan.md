@@ -24,3 +24,16 @@ You can see the gantt chart and time estimated and used in each task in the foll
 You can see also the list in the link provided in the first section of this page.
 
 ## Record of the meetings
+
+20/2/17
+
+* Adaptation of our main changes to the original AoE with the feedback received in Team Presentation.
+* We spend most of the time searching for sprites to know if our Lord of the Ring ideas were possible.
+
+2/3/17
+
+* We talked about the final changes we will do to our AoE game and how is doing each member of the team with the concept discovery. 
+* In order to do the game more different from the original one, we decided to do a campaign mode with regions to fit the game and show all the features in the 20 min gameplay and to improve immersion. Doing a campaign mode we can do different objectives that appear in the LotR films and with the implementation of 4-5 regions we can show the most important locations.
+* We also designed the menus.
+
+Next: 9/3/17
