@@ -68,13 +68,13 @@ Although the core mechanics of the AoE saga will be kept, AoE: LOTR includes sev
 The following are the main focus and target of the team to accomplish while developing the game: 
 
 * **Replayability**: the game will allow to enjoy different experiences in every match and a very long-lasting useful life. 
-* **Diversity**: all players will find a faction, tactic and style that fits their preferences, as well as engage themselves  * into the discovery of a wide spectrum of game items. 
+* **Diversity**: all players will find a faction, tactic and style that fits their preferences, as well as engage themselves into the discovery of a wide spectrum of game items. 
 * **Challenge**: easy to learn, hard to master. AI will be implemented so players must use cunning and smart tactics to achieve victory.  
 * **Immersion**: maps based in the movies scenes, totally new factions, troops and buildings and OS music so the game transports the player into the LOTR world. 
  
 ### 1.3 About the team
 
-We are Nemesis Studios, a team of young developers[…] 
+We are Nemesis Studios, a team of young developers currently studying in UPC DDV grade. Our staff is composed by six members in different roles inside the studio.
  
 # Game goals     
 ### 2.1 Game progression (campaign)
