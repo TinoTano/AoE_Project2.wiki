@@ -215,7 +215,7 @@ Each region is bound to three unique characteristics: map, quest and bonus effec
 * **Map** represents the territory where the match will be played. Both general appearance and gameplay elements have been designed to resemble the scenario from LOTR books it is based on. 
 * **Quests** are map-related goals delivered to the player at the beginning of the match. Although it isn't necessary to complete the quest to win, doing so will derive in automatic victory. 
 * **Bonus effects** are buffs or unlocks granted to player once the respective match has been won.  
-* **Difficulty** ??? 
+* **Difficulty** specifies the challenge level players will face.
 
 Players will start the game already owning the region of Gondor. However, it won't grant any bonus effect. Before every match, it must be chosen which of the currently not controlled regions is  the target. Only if the following match is won, the region will now be controlled and the bonus granted. No matter the result, after the match has concluded players will be transported to CM so a new target can be chosen. 
 
