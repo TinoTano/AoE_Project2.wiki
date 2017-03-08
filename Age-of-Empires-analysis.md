@@ -1,7 +1,7 @@
 # Age Of Empires 2
 ![](http://compass.xboxlive.com/assets/52/f1/52f116c5-c3a6-44f1-a556-92623adc282d.png?n=AOE2HDLogo.png)
 ## Introduction
-Age of Empires II is the sequel to the real-time strategy game Age of Empires, following the same genre, developed by Ensemble Studios and published by Microsoft in 1999. Set in the Middle Ages and originally containing thirteen playable civilizations. Main features include: gather resources, which they use to build towns, create armies, and defeat their enemies.
+Age of Empires II is the sequel to the real-time strategy game Age of Empires, following the same genre, set in the Middle Ages and originally containing thirteen playable civilizations. Main features include: gather resources, which they use to build towns, create armies, and defeat their enemies.
 ![](https://msgpwebcdn.azureedge.net/ageofempires/wp-content/uploads/2015/07/3.jpg)
 ### Similar games
 * **Starcraft 2**: second instalment in the StarCraft series, one of the most popular modern real-time strategy games. This game is set on space and contains three playable races: the Terrain, the Protoss, and the Zerg.
@@ -15,4 +15,6 @@ Age Of Empires 2 topped sales charts in USA, South Korea, Japan, Germany, France
 Critics "universally acclaimed" the game and is still considered one of the best games ever released in history. It has a 92/100 in metacritic consequence of a long list of excellent review scores.
 ## Technical Profile:
 
+## Game History:
+_Age of Empires 2: The Age of Kings_ was developed by Ensemble Studios and published by Microsoft in 1999. _The Conqueres_ (expasion) came out in 2000. Its prequel _Age of Empires_ came out in 1997 and its sequel _Age Of Empires 3_ in 2005. A spin-off called _Age of Mythology_ was launched in 2002. And a remake version of AoE2 called _Age of Empires II HD Edition_ was made in 2013, it had a total of three expanisions: _The Forgotten_, _The African Kingdoms_ and _Rise Of The Rajas_.
 
