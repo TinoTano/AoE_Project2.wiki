@@ -24,6 +24,24 @@ However, after the alpha version QA will be critical. All the features will be f
 ___
 
 ##QA Workflows
+
 ![](http://i.imgur.com/gMRG3jP.jpg)
+
+
+###Alpha & Gold
 ![](http://i.imgur.com/gCLHi72.jpg)
+
+For the Alpha version will be following a slightly different workflow, more focused in fixing the bugs the game has before than implementing new features. Also as showed in the diagram, bugs with very high priority and critical impact, like game crashes, will be before everything. If the problem is too important to let it for later in the development, some features development could be stopped  in order to solve this conflict. 
+
+During the development of the Gold version, development freeze will have already happened, so no new features will be developed and the whole team will be fixing bugs.
+
+###Playtesting
 ![](http://i.imgur.com/OP2D62S.jpg)
+
+In order to make sure the game is enjoyable for the user, the QA team will be doing a series of playtests with several subjects. In order to know how to proceed after getting the information from the players, we will be following this workflow. The Pre-Test will allow to tell us if the opinion the player has about the game is because their backgrounds in videogames, their personality, etc. 
+
+Some important facts are that we will always work first on things that already exist. New ideas will be welcome, even if they don't really fit in the game spirit, but they allways will have the least priority. Also, all these new ideas before becoming features will have to be revised by the Game Design team.
+
+___
+
+##Development Freeze
