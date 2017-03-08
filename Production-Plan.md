@@ -13,6 +13,6 @@ You can see the gantt chart and time estimated and used in each task in the foll
 
 ## Risk and contingency list
 
-![Image]
+![Image](http://imgur.com/BZ4WmE7)
 
 ## Record of the meetings
