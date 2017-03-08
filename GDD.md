@@ -142,7 +142,7 @@ To summon a unit it is needed: have built the corresponding military building, h
 There's a limit on how many spawned allied troops are in the battlefield, which is based in the number of habitations built. Each habitation allows ten troops, to a hard limit of 150 troops. 
  
 
-_Troop specific stats are displayed in the sections [[6.2|https://github.com/TinoTano/AoE_Project2/wiki/GDD#92-troops-table-free-people]] and [[6.3|https://github.com/TinoTano/AoE_Project2/wiki/GDD#93-troops-table-sauron-army]] of this document._ 
+_Troop specific stats are displayed in the sections [[9.2|https://github.com/TinoTano/AoE_Project2/wiki/GDD#92-troops-table-free-people]] and [[9.3|https://github.com/TinoTano/AoE_Project2/wiki/GDD#93-troops-table-sauron-army]] of this document._ 
 
 ![Imgur](http://i.imgur.com/tBzmihp.png)
 
@@ -169,7 +169,7 @@ If a structure receives enough damage to deplete it's hitpoints, it is destroyed
 A structure can't be placed too near of another building, regardless of the owner of each one. They can't be built over water, resource pools or troops, neither. 
 
 
-_Structure specific stats are displayed in the sections [[6.4|https://github.com/TinoTano/AoE_Project2/wiki/GDD#94-structures-table-shared]] of this document._
+_Structure specific stats are displayed in the section [[9.4|https://github.com/TinoTano/AoE_Project2/wiki/GDD#94-structures-table-shared]] of this document._
 
 ![Imgur](http://i.imgur.com/7pKX2JH.jpg)
 
@@ -200,7 +200,7 @@ Maps are territories holding resource pools, town centers and all game elements 
 Terrains represent different kinds of soil and apply effects to buildings and units over them depending on the terrain's nature.  
 
 
-_Terrain effects are displayed in the section [[6.5|https://github.com/TinoTano/AoE_Project2/wiki/GDD#95-terrains-table]] of this document_
+_Terrain effects are displayed in the section [[9.5|https://github.com/TinoTano/AoE_Project2/wiki/GDD#95-terrains-table]] of this document_
 
 ![Imgur](http://i.imgur.com/6xC9eLz.png)
 
