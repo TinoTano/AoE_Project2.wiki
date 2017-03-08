@@ -18,3 +18,8 @@ Critics "universally acclaimed" the game and is still considered one of the best
 ## Game History:
 _Age of Empires 2: The Age of Kings_ was developed by Ensemble Studios and published by Microsoft in 1999. _The Conqueres_ (expasion) came out in 2000. Its prequel _Age of Empires_ came out in 1997 and its sequel _Age Of Empires 3_ in 2005. A spin-off called _Age of Mythology_ was launched in 2002. And a remake version of AoE2 called _Age of Empires II HD Edition_ was made in 2013, it had a total of three expanisions: _The Forgotten_, _The African Kingdoms_ and _Rise Of The Rajas_.
 
+Age of Empire2 uses the same game engine and similar code to its predecessor, also the development of the sequel (The Age of Empires 2) took a year longer than expected. 
+### Release Dates:
+**Windows, Mac OS**: September 30, 1999
+**PlayStation 2**: November 2, 2001
+**Windows (HD Edition)**: April 9, 2013
