@@ -15,3 +15,14 @@ On the FX sounds we will use basically the original ones, used in the game, and 
 This are some examples we are going to use: Swords, bow.
 
 Link: https://drive.google.com/drive/u/0/folders/0ByE6XpibkkZabkZSUk1BaDVpYkE
+
+
+* [Home](https://github.com/TinoTano/AoE_Project2/wiki)
+* [AoE Analysis](https://github.com/TinoTano/AoE_Project2/wiki/Age-of-Empires-analysis)
+* [GDD](https://github.com/TinoTano/AoE_Project2/wiki/GDD)
+* [UI Document](https://github.com/TinoTano/AoE_Project2/wiki/UI-Document)
+* [Audio Bible](https://github.com/TinoTano/AoE_Project2/wiki/Audio-Bible)
+* [Art Bible](https://github.com/TinoTano/AoE_Project2/wiki/Art-Bible)
+* [Tech Document](https://github.com/TinoTano/AoE_Project2/wiki/Tech-Document)
+* [QA Plan](https://github.com/TinoTano/AoE_Project2/wiki/QA-Plan)
+* [Production Plan](https://github.com/TinoTano/AoE_Project2/wiki/Production-Plan)
