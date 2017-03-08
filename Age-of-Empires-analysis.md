@@ -9,7 +9,10 @@ Age of Empires II is the sequel to the real-time strategy game Age of Empires, f
 * **Stronghold** Series: The game focuses on a historical setting (Medieval England). It had a string economic side that felt refreshing (it even has a full campaign based on that).
 * **Anno 1701** (1701 A.D.): This game (which also falls into the real-time strategy category) focuses on the economy of the settlements that the player creates. Notice there are several games in these series.
 * The genre is quite wide and has many other games in it: Rise Of Nations, Warhammer 40k, The Lord of the Rings: The Battle for Middle-earth II, etc.
+
 ### Market Reception:
 Age Of Empires 2 topped sales charts in USA, South Korea, Japan, Germany, France, United Kingdom and Australia. And spent two years and eight months on top 20 sales list.
 Critics "universally acclaimed" the game and is still considered one of the best games ever released in history. It has a 92/100 in metacritic consequence of a long list of excellent review scores.
 ## Technical Profile:
+
+
