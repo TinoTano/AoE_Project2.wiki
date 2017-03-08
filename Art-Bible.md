@@ -38,3 +38,6 @@ All character have five spritesheets(Attack, Idle, Move, Die, Corpse) and each s
 ![srptesheet](https://i.gyazo.com/45ba3dcd5012afc34f0f04724152adc7.png)
 
 As you can see the animations have between 10 to 15 frames per direction, making the exeption of the buildings that only have one sprite.
+Another example: Gandalf Idle
+
+![GIdele](https://i.gyazo.com/4137413dd59215bf7a3cef5eb914058f.png)
