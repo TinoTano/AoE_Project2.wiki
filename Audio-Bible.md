@@ -12,6 +12,6 @@ Link to the music: https://drive.google.com/drive/u/0/folders/0ByE6XpibkkZaNDluc
  
 On the FX sounds we will use basically the original ones, used in the game, and maybe even we create ourselves some. 
 
-This are some examples we are going to use: swords, bow, worker.
+This are some examples we are going to use: Swords, bow.
 
 Link: https://drive.google.com/drive/u/0/folders/0ByE6XpibkkZabkZSUk1BaDVpYkE
