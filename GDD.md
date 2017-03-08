@@ -1,8 +1,8 @@
  
 # Content index 
  
-1. [[Introduction|https://github.com/TinoTano/AoE_Project2/wiki/GDD/Introduction]]   
-1.1 Game concept   
+1. [[Introduction|https://github.com/TinoTano/AoE_Project2/wiki/GDD#introduction]]   
+1.1 [[Game concept|https://github.com/TinoTano/AoE_Project2/wiki/GDD/#11-game-concept]]   
 1.2 Game pillars    
 1.3 About the team
  
