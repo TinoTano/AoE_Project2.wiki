@@ -31,7 +31,7 @@ If it's a villager, it will show all currently researched structures.
 * 2: In this tab appears the current state of the selected troop or building. This includes: name, current hitpoints and max hitpoints, etc.
 If several troops are being selected at once, this tab will display buttons representing each one of them, which can be clicked to select a certain unit.
 * 3: The minimap is displayed here, showing the currently explored map region and the elements on it.
-There are as well some buttons with map-related actions.
+There are 4 buttons, all in the bottom part of the map.
 * 4: On the left, it's displayed the amount of currently stored resources and current and max population.
 On the right, a series of buttons that will open three different tabs.
 * 5: Here a label is displayed with a description of every element the mouse is on.
