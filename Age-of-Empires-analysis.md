@@ -1,2 +1,11 @@
 # Age Of Empires 2
 ![](http://compass.xboxlive.com/assets/52/f1/52f116c5-c3a6-44f1-a556-92623adc282d.png?n=AOE2HDLogo.png)
+## Introduction
+Age of Empires II is the sequel to the real-time strategy game Age of Empires, following the same genre, developed by Ensemble Studios and published by Microsoft in 1999. Set in the Middle Ages and originally containing thirteen playable civilizations. Main features include: gather resources, which they use to build towns, create armies, and defeat their enemies.
+![](https://msgpwebcdn.azureedge.net/ageofempires/wp-content/uploads/2015/07/3.jpg)
+## Similar games
+* **Starcraft 2**: second instalment in the StarCraft series, one of the most popular modern real-time strategy games. This game is set on space and contains three playable races: the Terrain, the Protoss, and the Zerg.
+* **Warcraft 3**: a fantasy real-time strategy game released in 2002 by Blizzard Entertainment.
+* **Stronghold** Series: The game focuses on a historical setting (Medieval England). It had a string economic side that felt refreshing (it even has a full campaign based on that).
+* **Anno 1701** (1701 A.D.): This game (which also falls into the real-time strategy category) focuses on the economy of the settlements that the player creates. Notice there are several games in these series.
+* The genre is quite wide and has many other games in it: Rise Of Nations, Warhammer 40k, The Lord of the Rings: The Battle for Middle-earth II, etc.
