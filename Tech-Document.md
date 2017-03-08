@@ -170,7 +170,6 @@ Solve memory leaks.
 
 * Camera moving with cursor.
 * Added enemy unit and bulding.
-* Basic combat between fiendly units and enemies.
 * Multiple units selection.
 
 ### **Version 0.3:**
@@ -184,6 +183,7 @@ Solve memory leaks.
 * Resources gathering.
 * Units creation with resources.
 * Camera culling.
+* Basic combat between fiendly units and enemies.
 
 ### **Version 0.5 (Prototype):**
 
