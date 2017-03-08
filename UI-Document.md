@@ -3,6 +3,8 @@
 The cursor will use the same sprites as the original Age of Empires. The background is changed to suit the new Lord Of The Rings environment, and also the buttons are redesigned. The options are:
 ## a. Campaign
 Campaign or story mode lets the player load a previous campaign or start a brand new one, the player will be asked a difficulty if the last option is selected.
+![](http://i.imgur.com/BCT8lCq.png)
+![](http://i.imgur.com/Ra1epN0.png)
 ## b. Skirmish
 Skirmish a game mode that allows the player to start a quick game against the machine. When this option is selected, several options will be customizable such as the race, the map and difficulty.
 ## c. Settings
