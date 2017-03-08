@@ -1,4 +1,5 @@
 # Table of Contents
+* [AoE Analysis](https://github.com/TinoTano/AoE_Project2/wiki/Age-of-Empires-analysis)
 * [Home](https://github.com/TinoTano/AoE_Project2/wiki)
 * [GDD](https://github.com/TinoTano/AoE_Project2/wiki/GDD)
 * [UI Document](https://github.com/TinoTano/AoE_Project2/wiki/UI-Document)
