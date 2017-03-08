@@ -14,4 +14,4 @@ On the FX sounds we will use basically the original ones, used in the game, and 
 
 This are some examples we are going to use: swords, bow, worker.
 
-Link
+Link: https://drive.google.com/drive/u/0/folders/0ByE6XpibkkZabkZSUk1BaDVpYkE
