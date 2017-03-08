@@ -20,6 +20,8 @@ When clicking here, a list of the memebers of the grup should appear. Each membe
 NOTE: NOT FINAL ART
 
 #Game Map
+During the campaign the LotR map will be displayed before every mission. By clicking on a red area it will be enlighted showing the description of the mission, the region, and a picture of it. Blue and grey areas cannot be selected.
+![](http://i.imgur.com/aHMtFTk.png)
 
 #HUD
 ![](http://i.imgur.com/QOrtk8H.jpg)
