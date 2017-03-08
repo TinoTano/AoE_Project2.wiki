@@ -14,9 +14,8 @@ This option lets the player activate or deactivate the sound of the game and als
 ## e. Credits
 When clicking here, a list of the memebers of the grup should appear. Each member with his name and role.
 ![](http://i.imgur.com/18jCiQq.jpg)
-## e. Quit
 
-Simple flow diagram:
+## Simple flow diagram:
 ![](http://i.imgur.com/quhZEpJ.png)
 NOTE: NOT FINAL ART
 
