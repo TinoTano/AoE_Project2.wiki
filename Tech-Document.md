@@ -110,7 +110,7 @@ IDLE_STATE
 If function is short (like 10 lines or less), define it Inline.
 
 
-##**Target Hardware**
+## **Target Hardware**
 
 * **Platform:** PC
 
@@ -124,9 +124,9 @@ If function is short (like 10 lines or less), define it Inline.
 
 * **Hard Drive:** 2 GB HD space
 
-##**Performance Budgets**
+## **Performance Budgets**
 
-###**Tools to test game performance:**
+### **Tools to test game performance:**
 
 [Brofiler](http://www.brofiler.com/)
 Performance timing.
@@ -134,7 +134,7 @@ Performance timing.
 [Dr. Memory](http://www.drmemory.org/)
 Solve memory leaks.
 
-###**Budget acceptance:**
+### **Budget acceptance:**
 
 **Game start (Modules initialization):** < 5000ms.
 
@@ -151,13 +151,13 @@ Solve memory leaks.
 **UI:** <= 3ms.
 
 
-##**Branching Policy**
+## **Branching Policy**
 
 * The branches will only be allowed if we are making many tasks at the same time and these are potentially conflicting.
 * While QA tests, a branch will be created to perform the corresponging tests.
 * Imform before creating and synching the branch to avoid problems.
 
-##**Version List**
+## **Version List**
 
 ### **Version 0.1:**
 
