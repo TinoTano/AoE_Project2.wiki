@@ -178,6 +178,7 @@ Solve memory leaks.
 * Prototype of a real game map.
 * Resources (visual).
 * Group movement and positioning.
+* Full screen mode
 
 ### **Version 0.4:**
 
