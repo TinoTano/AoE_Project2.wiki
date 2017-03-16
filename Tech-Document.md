@@ -177,6 +177,7 @@ Solve memory leaks.
 * Scene HUD (not functional).
 * Prototype of a real game map.
 * Resources (visual).
+* Group movement and positioning.
 
 ### **Version 0.4:**
 
