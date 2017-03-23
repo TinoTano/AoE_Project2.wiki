@@ -177,8 +177,7 @@ Solve memory leaks.
 * Scene HUD (not functional).
 * Prototype of a real game map.
 * Resources (visual).
-* Group movement and positioning.
-* Full screen mode
+* Basic group movement and positioning.
 
 ### **Version 0.4:**
 
@@ -186,6 +185,7 @@ Solve memory leaks.
 * Units creation with resources.
 * Camera culling.
 * Basic combat between fiendly units and enemies.
+* Group movement and positioning improvement.
 
 ### **Version 0.5 (Prototype):**
 
@@ -194,6 +194,7 @@ Solve memory leaks.
 * Display units/buildings images and stats in HUD.
 * Game win/lose condition (Base destroyed).
 * Different scenes with transitions (menu -> level -> level ended -> menu).
+* Full screen mode.
 
 ### **Version 0.6:**
 
