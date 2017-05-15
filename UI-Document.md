@@ -40,4 +40,4 @@ On the right, a series of buttons that will open three different tabs.
 * 6: Here a label with the current mission/objectives.
 
 
-
+[Link to UI's UML](https://docs.google.com/drawings/d/1gvXU-li5H-bf4pn2a6BOE75FhgZVHW5YmXRpW6_CCt0/edit?usp=sharing)
